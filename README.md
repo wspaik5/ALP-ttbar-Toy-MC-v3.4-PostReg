@@ -110,5 +110,5 @@ Text and figures: CC BY 4.0. Code: MIT.
 
 ## Reproduction & Frozen Modules Note
 - Reproduction outputs in `reproduction/` (`reproduction_run.log`, `v34_prereg_per_seed.csv`, `v34_prereg_prediction_scorecard.csv`, `v34_prereg_results.json`) match the root reference outputs in line count and file size.
-- Frozen modules in `frozen/` (`endcap_sim.py`, `mtag_v22.py`, `mtag_v24.py`) originate from prior fixed versions (`v2.2`/`v2.4`) and remain unchanged.
-
+- Frozen modules in `frozen/` (`endcap_sim.py`, `mtag_v22.py`, `mtag_v24.py`) originate from prior fixed versions (`v2.2`/`v2.4`) and remain unchanged; MD5 checks pass in `reproduction/reproduction_run.log`.
+- Reproduction run: all gates G0–G3 PASS (G2 max rel. dev. 1.1e-12), same overall verdict as the registered run.
