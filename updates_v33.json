@@ -1,0 +1,9 @@
+{
+ "7.4": "In arm M the removal-set overlap is 17.5% at x = 0 and 25.8% at x = 200, against 3.6% and 5.9% in arm T. This is expected if the measured longitudinal pull and λ<sub>pos</sub> both depend on the measured position, and it may reduce the independent information of the two channels that the truth-based toy suggested. A union discriminator should be tested with the measured fit term and a grid that cannot bind (Section 8.1).",
+ "7.5": "v3.3 shows that the input to the fit term changes both the baseline cut and the removal sets (Sections 4–6). A validation programme should define the fit term from measured quantities from the start.",
+ "7.7": "Unchanged. v3.3 is not calibrated to either LHCb regime; Section 8.2 gives where the Upgrade I and II hypotheses stand.",
+ "7.8": "The condition set in the v3.2 note, to revisit HL-LHC only after the fit term is computed from measured quantities, is now met in form, but the registered run does not give a clean answer because of the grid ceiling (Section 5.1). Exploratory re-referencing (Table 4) shows the full tag still degrading less than λ<sub>pos</sub>-only trimming at x = 200 and 400 in arm M, with a smaller gap than in arm T in three of four comparisons. The suggestion that λ<sub>pos</sub>-only trimming could become the preferred approach at the HL-LHC remains unsupported.",
+ "7.10": "Item (ii) now also has a measured-fit-term toy run (see the note on §7.8). Items (i) LHCb Run 3 and (iii) FCC-ee remain untested.",
+ "7.11": "The VELO geometry module should use the measured-quantity fit term and a threshold grid that cannot bind from the start; v3.3 shows that the x = 0 comparison is grid-sensitive.",
+ "7.12": "v3.3 did not test the cost or trigger argument. At x = 0 on the registered grid the λ<sub>pos</sub>-only tag gave the lower UL proxy in arm M (R<super>M</super><sub>UL</sub>(0) = 0.5305), but this is a grid-limited value (Section 5.1) and is not a basis for dropping the fit term."
+}

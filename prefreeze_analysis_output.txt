@@ -1,0 +1,49 @@
+Dense grid (max 1000): best t per (arm, tag, x) over seeds 0-19
+arm tag     x  t_best min/median/max   B>0 at best   UL(dense)/UL(reg) mean
+M   full    0    28.0   28.5   29.0   12/20        0.5301 (min 0.4840)
+M   full   25    25.0   26.0   26.0    7/20        0.9715 (min 0.9007)
+M   full   50    23.0   23.0   24.0   11/20        0.9979 (min 0.9975)
+M   full  100    19.0   20.0   20.0    6/20        0.9939 (min 0.9925)
+M   full  200    16.0   16.0   17.0    8/20        0.9956 (min 0.9876)
+M   full  400    13.0   14.0   14.0    2/20        0.9954 (min 0.9934)
+M   pos     0     0.0    0.0    0.0    0/20        1.0000 (min 1.0000)
+M   pos    25     0.0    0.0    0.0    0/20        1.0000 (min 1.0000)
+M   pos    50     0.0    0.0    0.0    0/20        1.0000 (min 1.0000)
+M   pos   100     0.0    0.0    0.0    0/20        1.0000 (min 1.0000)
+M   pos   200     0.0    0.0    0.0    0/20        1.0000 (min 1.0000)
+M   pos   400     0.0    0.0    0.0    0/20        1.0000 (min 1.0000)
+M0  full    0    28.0   28.5   29.0   12/20        0.5301 (min 0.4840)
+M0  full   25    25.0   25.0   26.0   11/20        0.9842 (min 0.9295)
+M0  full   50    23.0   23.0   24.0    8/20        0.9980 (min 0.9973)
+M0  full  100    19.0   20.0   20.0    7/20        0.9936 (min 0.9924)
+M0  full  200    15.0   16.0   16.0    1/20        0.9999 (min 0.9983)
+M0  full  400    12.0   12.0   12.0    4/20        1.0000 (min 1.0000)
+M0  pos     0     0.0    0.0    0.0    0/20        1.0000 (min 1.0000)
+M0  pos    25     0.0    0.0    0.0    0/20        1.0000 (min 1.0000)
+M0  pos    50     0.0    0.0    0.0    0/20        1.0000 (min 1.0000)
+M0  pos   100     0.0    0.0    0.0    0/20        1.0000 (min 1.0000)
+M0  pos   200     0.0    0.0    0.0    0/20        1.0000 (min 1.0000)
+M0  pos   400     0.0    0.0    0.0    0/20        1.0000 (min 1.0000)
+T   full    0    23.0   24.0   25.0    9/20        0.9992 (min 0.9982)
+T   full   25    20.0   21.0   22.0    9/20        0.9960 (min 0.9946)
+T   full   50    18.0   19.0   19.0    3/20        0.9932 (min 0.9924)
+T   full  100    15.0   16.0   16.0    4/20        0.9995 (min 0.9984)
+T   full  200    12.0   12.0   13.0    3/20        0.9999 (min 0.9990)
+T   full  400    10.0   10.0   10.0    1/20        0.9948 (min 0.9942)
+T   pos     0     0.0    0.0    0.0    0/20        1.0000 (min 1.0000)
+T   pos    25     0.0    0.0    0.0    0/20        1.0000 (min 1.0000)
+T   pos    50     0.0    0.0    0.0    0/20        1.0000 (min 1.0000)
+T   pos   100     0.0    0.0    0.0    0/20        1.0000 (min 1.0000)
+T   pos   200     0.0    0.0    0.0    0/20        1.0000 (min 1.0000)
+T   pos   400     0.0    0.0    0.0    0/20        1.0000 (min 1.0000)
+
+Ceiling criterion for grids REG + integers 26..U (step 1 to 80, then dense points <= U):
+U =   30: worst fraction at ceiling with B>0 = 0.00 
+U =   35: worst fraction at ceiling with B>0 = 0.00 
+U =   40: worst fraction at ceiling with B>0 = 0.00 
+U =   50: worst fraction at ceiling with B>0 = 0.00 
+U =   60: worst fraction at ceiling with B>0 = 0.00 
+U =   80: worst fraction at ceiling with B>0 = 0.00 
+U =  100: worst fraction at ceiling with B>0 = 0.00 
+U =  150: worst fraction at ceiling with B>0 = 0.00 
+U =  200: worst fraction at ceiling with B>0 = 0.00 

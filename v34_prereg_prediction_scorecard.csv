@@ -1,0 +1,15 @@
+ID,Tier,Description,Criterion,Status
+G0,Gate,Identity: v3.3 code path with true z == v3.2,,PASS
+G1,Gate,Arm T reproduces archived v3.2 per-seed values,,PASS
+G2,Gate,Vectorised scan == original scan on the registered grid,,PASS
+G3,Gate,Ceiling criterion on the v3.4 grid,,PASS
+C1,Core,"Truth-input effect on the full tag is small (M, reference x = 0)",mean[D_full^M(200) - D_full^T(200)] < 0.01,CONFIRMED
+C2,Core,With the measured fit term the full tag still degrades less than lambda_pos,mean[D_full^M(200) - D_pos(200)] < -0.005 (reference x = 0),CONFIRMED
+C3,Core,Full tag (measured fit term) improves the toy UL proxy at x = 0,mean R_UL^M(0) > 1,CONFIRMED
+S1,Secondary,C1 and C2 hold with reference x = 50,"gap_T^M(200) < 0.01 and gap_pos^M(200) < -0.005, reference x = 50",CONFIRMED
+S2,Secondary,R_UL^M does not decrease with x,R_UL^M(x_k+1) >= R_UL^M(x_k) - 0.0005 for all steps,CONFIRMED
+S3,Secondary,Full tag still preferred at the strongest overlay,mean R_UL^M(400) > 1,CONFIRMED
+S4,Secondary,"C1 and C2 hold without the ad hoc fit noise (M0, reference x = 0)",gap_T^M0(200) < 0.01 and gap_pos^M0(200) < -0.005,CONFIRMED
+D1,Diagnostic,Cost of the measured fit term at x = 0 is small,mean[UL_full^M(0) / UL_full^T(0)] < 1.02,CONFIRMED
+D2,Diagnostic,Arm T is insensitive to the grid change,|mean R_UL^T(0) (v3.4 grid) - mean R_UL^T(0) (registered grid)| < 0.01,CONFIRMED
+OVERALL,,Overall verdict,,SUPPORTED

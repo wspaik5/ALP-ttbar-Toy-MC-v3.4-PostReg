@@ -1,0 +1,6 @@
+G0 identity: mismatches=0 -> PASS
+G1 closure: mismatches=0  max rel. deviation=0.0e+00  mean R_UL(0)=1.0374 -> PASS
+
+real	5m22.862s
+user	9m22.143s
+sys	0m5.567s

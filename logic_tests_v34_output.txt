@@ -1,0 +1,23 @@
+PASS  pilot-like values -> all CONFIRMED, SUPPORTED
+PASS  C1 tie 0.01 -> REFUTED
+PASS  C1 0.01-1e-13 rounds to tie -> REFUTED
+PASS  C1 0.0099 -> CONFIRMED
+PASS  C2 tie -0.005 -> REFUTED, verdict NOT SUPPORTED
+PASS  C3 R=1 -> REFUTED, verdict PARTIAL
+PASS  C1 refuted only -> PARTIAL
+PASS  C1 non-finite -> NOT EVALUABLE, INDETERMINATE
+PASS  S2 step -0.0005 (tolerance) -> CONFIRMED
+PASS  S2 step -0.0006 -> REFUTED
+PASS  S3 R(400)=1 -> REFUTED
+PASS  S1 fails on gap_pos ref50
+PASS  S4 fails on M0 gap_T
+PASS  D1 tie 1.02 -> REFUTED
+PASS  D2 |diff|=0.01 -> REFUTED
+PASS  gate failed -> all NOT EVALUATED
+PASS  G0 failed -> verdict NOT EVALUATED
+PASS  G2 failed -> verdict NOT EVALUATED
+PASS  G3 failed -> predictions NOT EVALUABLE, verdict INDETERMINATE (G3)
+PASS  G3: 2 of 50 seeds (4%) at ceiling with B>0 -> PASS
+PASS  G3: 3 of 50 seeds (6%) at ceiling with B>0 -> FAIL
+PASS  G3: ceiling with B=0 does not count
+22/22 logic tests passed
