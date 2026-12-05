@@ -1,4 +1,4 @@
-8⁸# ALP-ttbar Toy MC v3.4 — Post-Registration
+# ALP-ttbar Toy MC v3.4 — Post-Registration
 
 **Measured-Quantity Fit Term on an Extended Threshold Grid — Results**
 
